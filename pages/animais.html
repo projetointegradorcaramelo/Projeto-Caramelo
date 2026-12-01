@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Animais – Projeto Caramelo</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body data-pagina="animais">
+  <header class="cabecalho">
+    <h1>ANIMAIS</h1>
+    <a class="marca" href="../index.html" aria-label="Projeto Caramelo - tela inicial">
+      <span class="logo" aria-hidden="true">🐾</span>
+      <b>Projeto Caramelo</b>
+    </a>
+  </header>
+
+  <main class="conteudo">
+    <section class="pesquisa" aria-label="Pesquisar e filtrar animais">
+      <label class="sr-only" for="busca-animal">Pesquisar por nome, local ou descrição</label>
+      <div class="linha-pesquisa">
+        <input id="busca-animal" type="text" placeholder="Pesquisar animais">
+      </div>
+      <div class="filtros-animais" role="group" aria-label="Filtrar por situação">
+        <button class="filtro-animal" type="button" data-filtro="todos" aria-pressed="true">Todos</button>
+        <button class="filtro-animal" type="button" data-filtro="desaparecido" aria-pressed="false">Desaparecidos</button>
+        <button class="filtro-animal" type="button" data-filtro="perdido" aria-pressed="false">Perdidos/encontrados</button>
+        <button class="filtro-animal" type="button" data-filtro="adocao" aria-pressed="false">Para adoção</button>
+      </div>
+    </section>
+
+    <div id="lista-animais" class="grade" aria-live="polite"></div>
+  </main>
+
+  <a class="btn-adicionar" href="publicar-animal.html" aria-label="Publicar animal">+</a>
+  <script src="../js/animais.js"></script>
+  <script src="../js/denuncias.js"></script>
+  <script src="../js/navegacao.js"></script>
+</body>
+</html>
